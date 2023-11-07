@@ -2,7 +2,7 @@ Welcome to the verilog-runner wiki!
 
 Use the Releases to download the script for your OS (Linux/windows only) to download iverilog and the extension.
 
-# Install for Windows
+## Install for Windows
 
 Make sure to run the powershell script in a terminal with administrator access.
 
@@ -22,6 +22,8 @@ In the prompt do not change any of the setting. The default ones work best with 
 
 This completes the installation in Windows
 
-# Install for Linux 
+## Install for Linux 
 
 Coming Soon
+
+Proceed to [Manual](https://github.com/tridot64/verilog-runner/wiki/Manual)
