@@ -22,8 +22,4 @@ In the prompt do not change any of the setting. The default ones work best with 
 
 This completes the installation in Windows
 
-## Install for Linux 
-
-Coming Soon
-
 Proceed to [Manual](https://github.com/tridot64/verilog-runner/wiki/Manual)
